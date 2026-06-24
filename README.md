@@ -1,16 +1,44 @@
-# React + Vite
+# Lumina Photography
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+摄影师个人网站 — 暗色艺术风格，使用 Next.js + TypeScript + Tailwind CSS 构建。
 
-Currently, two official plugins are available:
+## 技术栈
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Next.js** — React 框架
+- **TypeScript** — 类型安全
+- **Tailwind CSS** — 样式框架
+- **Google Fonts** — Playfair Display + Inter
 
-## React Compiler
+## 页面
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| 页面 | 路由 | 功能 |
+|------|------|------|
+| 首页 | `/` | Hero + 精选作品 + 介绍 |
+| 作品集 | `/portfolio` | 分类筛选 + Masonry 瀑布流 + Lightbox |
+| 关于 | `/about` | 个人介绍 + 时间线 + 设备专长 |
+| 联系 | `/contact` | 联系表单 + 社交媒体链接 |
 
-## Expanding the Oxlint configuration
+## 本地开发
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+npm install
+npm run dev
+# 打开 http://localhost:3000
+```
+
+## 构建生产版本
+
+```bash
+npm run build
+npm run start
+```
+
+## 部署
+
+推送到 GitHub 后，在 [vercel.com](https://vercel.com) 导入仓库即可自动部署。
+
+或者使用 Vercel CLI：
+
+```bash
+npx vercel --prod
+```
