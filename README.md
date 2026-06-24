@@ -42,4 +42,3 @@ npm run start
 ```bash
 npx vercel --prod
 ```
-# photographer-site-test
